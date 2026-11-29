@@ -1,4 +1,4 @@
-### Hi there! ![Uploading Hello Doraemon GIF - Hello Doraemon Nobita - Discover & Share GIFs.gif…]()
+### Hi there! <img src="https://tenor.com/view/hello-doraemon-nobita-hi-ドラえもん-gif-19920970" alt="Doraemon waving" width="32" />
 
 
 I'm **Kritika**, a software engineer and game developer based in India.

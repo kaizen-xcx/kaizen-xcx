@@ -7,6 +7,6 @@ I have great interest in full-stack development, artificial intelligence, human-
 
 Outside of work, I skate, play video games and make tech-related content.
 
-Currently exploring Python, probability for AI, and indie game design—including my Stanford Code in Place X project, [**Shadow Ninja: Escape the Castle**](https://github.com/kaizen-xcx/shadow-ninja).
+Currently exploring Python, probability for AI, and indie game design, including my Stanford Code in Place X project, [**Shadow Ninja: Escape the Castle**](https://github.com/kaizen-xcx/shadow-ninja).
 
 **Let's connect!**

@@ -1,4 +1,4 @@
-### Hi there! <img src="https://i.pinimg.com/originals/9b/88/20/9b8820b5602c65321f7d0074246fd0f5.gif" width="40" />
+### Hi there! <img src="https://i.pinimg.com/originals/9b/88/20/9b8820b5602c65321f7d0074246fd0f5.gif" width="70" />
 
 
 I'm **Kritika**, a software engineer and game developer based in India.

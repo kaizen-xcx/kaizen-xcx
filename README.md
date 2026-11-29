@@ -1,4 +1,4 @@
-### Hi there! <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5kZ2N6eG5kZ2N6eG5kZ2N6eG5kZ2N6eG5kZ2N6eG5kZ2N6/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" />
+### Hi there! <img src="https://tenor.com/view/hello-doraemon-nobita-hi-%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93-gif-19920970?utm_source=share-button&utm_medium=Social&utm_content=pinterest" alt="Doraemon waving" width="32" />
 
 I'm **Kritika**, a software engineer and game developer based in India.
 

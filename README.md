@@ -1,4 +1,4 @@
-### Hi there! 
+### Hi there! <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5kZ2N6eG5kZ2N6eG5kZ2N6eG5kZ2N6eG5kZ2N6eG5kZ2N6/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" />
 
 I'm **Kritika**, a software engineer and game developer based in India.
 
